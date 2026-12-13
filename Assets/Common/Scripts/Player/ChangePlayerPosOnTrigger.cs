@@ -10,7 +10,7 @@ public class ChangePlayerPosOnTrigger : MonoBehaviour
     
         // Reset speed
         var rb = other.gameObject.GetComponent<Rigidbody>();
-        rb.velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
         rb.rotation = Quaternion.identity;
         rb.angularVelocity = Vector3.zero;
     

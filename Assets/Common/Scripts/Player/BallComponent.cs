@@ -16,7 +16,7 @@ public class BallComponent : MonoBehaviour
     private void EventsOnObstacleTrigger()
     {
         // Reset player velocity and rotation
-        _rb.velocity = Vector3.zero;
+        _rb.linearVelocity = Vector3.zero;
         _rb.rotation = Quaternion.identity;
         _rb.angularVelocity = Vector3.zero;
 

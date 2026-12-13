@@ -10,7 +10,7 @@ public class TeleportHandler : MonoBehaviour
 
         // Reset player velocity and rotation
         var rb = other.GetComponent<Rigidbody>();
-        rb.velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
         rb.rotation = Quaternion.identity;
         rb.angularVelocity = Vector3.zero;
 

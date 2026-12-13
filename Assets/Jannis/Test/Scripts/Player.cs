@@ -22,7 +22,7 @@ public class Player : MonoBehaviour
     {
         rb.position = spawn.transform.position;
         rb.rotation = Quaternion.identity;
-        rb.velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
     }
 
     /*void Jump()
